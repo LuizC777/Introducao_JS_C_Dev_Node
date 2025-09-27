@@ -1,0 +1,1 @@
+console.log('Hello world e olá mundo')
